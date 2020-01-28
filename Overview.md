@@ -76,4 +76,4 @@ Result:
 
 Also, memory using is optimal too. This is memory using for `mars_4000_20_20_95_180_5_no_z`:
 
-[[]]
+[[images/memory_using.png]]
