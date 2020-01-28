@@ -1,1 +1,1 @@
-algorithm
+#### _**I use Suurballe's algorithm**_ (look [here](https://en.wikipedia.org/wiki/Suurballe%27s_algorithm) , [here](http://www.macfreek.nl/memory/Disjoint_Path_Finding) or [here](https://github.com/elijahkash/lemin/wiki/docs/surballe_alg.pdf)).
