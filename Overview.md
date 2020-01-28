@@ -1,6 +1,6 @@
 ## Task statement
 
-There's an undirected unweighted graph (farm by subject) described in the file with flow size (ants number's). We had to read it, valid it, find minimum-cost flow (best combinations of ways for transfer ants between `start` and `end`) and print the final path of ants (for every ant).
+There's an undirected unweighted graph (farm by subject) described in the file with flow size (ants number's). We had to read it, valid it, find minimum-cost flow - disjoint path (by connects and nodes) - best combinations of ways for transfer ants between `start` and `end`, and print the final path of ants (for every ant).
 
 We are also given a map generator. To complete the project, we need to solve the `--big-superposition` (random map : from 2.5 to 5.5 thousands nodes and random connects) maps in no more than 3 seconds (on school imac's) and find a solution no more than 3 moves worse than expected (the generator displays this expectation as a comment).
 
