@@ -28,7 +28,7 @@
 So, special for _lemin_ I wrote a simple but fast version of `get_next_line()` (and put into my _libft_).
 > Take a look at [ft_fast_input_gnl.h](https://github.com/elijahkash/libft/blob/master/includes/ft_fast_input_gnl.h) [ft_fast_input_gnl.c](https://github.com/elijahkash/libft/blob/master/sources/ft_fast_input_gnl.c)
 
-### Data storage
+### Data valid and storage
 
 **1.** For storage data while reading I use my `t_vector` - dynamic array from _libft_:
 - access any element - `O(1)`
@@ -47,6 +47,7 @@ So, special for _lemin_ I wrote a simple but fast version of `get_next_line()` (
   - add into `names` new item with value = `chars.curlen`
   - add into `chars` `j-i + 1` items - full name + `'\0'` 
   - go to get next line and repeat
+> by the way - in fact, on each iteration wi will call 1 `malloc()` for `line` and then `free()` it. simple for system's memory management => fast!
   - after read all nodes, iterate over `names` and turn indexes (size_t) to direct pointers (char *) (they always have same size, but we can store pointer while reading because we work with dynamic struct and it may realocate memory.)
 - Here are the benefits of this approach:
   - `names` - usual array of pointers. each pointer pointed to 'C'-string. convenient for work
@@ -54,3 +55,20 @@ So, special for _lemin_ I wrote a simple but fast version of `get_next_line()` (
   - all these strings are next to each other in the `chars` - ideal for caching
   - each line takes exactly as much space as it needs and not a single byte more 
   - _**we can use index of node in `names` as ID!!!**_ from here on, for indicate to particular node we will use itself index in `names`. This is **extremely convenient**!
+
+**3.** Connect storage:
+- create `t_vector connects` - stored item - `{int;int}` (structure with two numbers)
+- We get 2 names. For every, we need match it with particular node. Best way - use nodes ID. So our task - the fastest search for the location of an element `name` in an array `names`.
+- Best case - binary search.
+- So, when I read all nodes, I am just sort `names` using usual `qsort()` and `strcmp()`. And for match every node in connections by simplest binary search. Nothing difficult and very quickly.
+> Why not binary tree or hesh-table?
+>  1. more difficult memory organisation and not so good for cache.
+>  2. it have no sense - such structures use, when we need fast search while push and pop data. in our case, we read all data, then work with it. simple array and qsort + binaryfind MUCH faster! 
+
+By the way, we also need to verify that all names are unique. After sorting the `names` it became easy! Just iter over all vector and compare `i` and `i+1` elements!
+
+So, short overview:
+ - add new node - `O(1)
+ - qsort - `N * log (N)`
+ - validation - `O(N)`
+ - add new connect - `2 * log(N)`
