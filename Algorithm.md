@@ -41,16 +41,16 @@ Each connect has its own state:
 
 ## Algorithm
 
-[[images/solve.png]]
+[[images/solve.png \| height=800px]]
 
 [[images/find_new_path.png]]
 
-[[images/mark_node.png]]
+[[images/mark_node.png \| height=800px]]
 
-[[images/reverse_path.png]]
+[[images/reverse_path.png \| height=900px]]
 
-[[images/find_new_parent.png]]
+[[images/find_new_parent.png \| height=800px]]
 
-[[images/reverse.png]]
+[[images/reverse.png \| height=500px]]
 
-[[images/restore_path.png]]
+[[images/restore_path.png \| height=600px]]
