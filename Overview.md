@@ -1,6 +1,6 @@
 ## Task statement
 
-There's an undirected unweighted graph (farm by subject) described in the file with flow size (ants number's). We had to read it, valid it, find minimum-cost flow - disjoint path (by connects and nodes) - best combinations of ways for transfer ants between `start` and `end`, and print the final path of ants (for every ant).
+There's an undirected unweighted graph (farm by subject) described in the file with flow size (ants number's). We had to read it, write it back to output, valid it, find minimum-cost flow - disjoint path (by connects and nodes) - best combinations of ways for transfer ants between `start` and `end`, and print the final path of ants (for every ant).
 
 > [This is the full subject.](https://github.com/elijahkash/lemin/blob/master/docs/lem-in.en.pdf)
 
