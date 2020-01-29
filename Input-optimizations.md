@@ -68,7 +68,7 @@ So, special for _lemin_ I wrote a simple but fast version of `get_next_line()` (
 By the way, we also need to verify that all names are unique. After sorting the `names` it became easy! Just iter over all vector and compare `i` and `i+1` elements!
 
 So, short overview:
- - add new node - `O(1)
+ - add new node - `O(1)`
  - qsort - `N * log (N)`
  - validation - `O(N)`
  - add new connect - `2 * log(N)`
